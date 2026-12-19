@@ -1,0 +1,7 @@
+.DS_Store
+*.epub
+*.pages
+isgc08-study-plan/
+playground/
+out/
+bin/
