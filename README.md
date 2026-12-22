@@ -7,6 +7,6 @@
 *Demo · sequence diagram · smoke test*
 
 
-![Analysis class diagram: library and books](diagrams/basics-notation-class.svg)
+![Sequence: hello again](diagrams/hello2.svg)
 
-*Analysis · class diagram · library holds books*
+*Demo · sequence diagram · my first change*
